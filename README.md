@@ -49,7 +49,7 @@ Then open http://localhost:8000. There is no build step and nothing to install. 
 
 CIS Controls Education Tool is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The book’s lesson on the CIS Controls rests on this page, so when CIS adds a safeguard or moves one to another group, the page and the lesson change together. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). CIS adds safeguards and moves others from one group to the next. The page is corrected, and so is what the book says about the implementation groups. It adds:
 
 - A table that sets the CIS Controls beside NIST CSF 2.0 and ISO/IEC 27001 (chapter 4, Laws, Regulations, and Standards)
 - An exercise on the five levels of maturity, in three areas (chapter 5, Principles of Security Engineering and Risk)
@@ -71,7 +71,7 @@ The [About page](https://siteq8.github.io/cis-edu-tool/about/) shows where each 
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-يقوم درس ضوابط CIS في الكتاب على هذه الصفحة، فإذا أضاف المركز إجراء أو نقله إلى مجموعة أخرى تغيرت الصفحة والدرس معا.
+يضيف المركز إجراءات وينقل أخرى من مجموعة إلى مجموعة، فتصحح الصفحة ويصحح ما يقوله الكتاب عن مجموعات التطبيق.
 
 - سؤال واحد يلخص كل ضابط، ويصلح مدخلا للدرس الأول (الفصل 1، مدخل إلى أمن المعلومات)
 - جدول يضع ضوابط CIS أمام NIST CSF 2.0 وISO/IEC 27001 (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
