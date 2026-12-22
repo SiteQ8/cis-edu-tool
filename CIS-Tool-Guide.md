@@ -1,6 +1,6 @@
 # Guide
 
-The page is read from top to bottom: the controls, your group, then maturity. The exercises below follow the same order. Each one works in a class and for a reader working alone.
+The page is read from top to bottom: the controls, your group, the other frameworks, then maturity. The exercises below follow the same order. Each one works in a class and for a reader working alone.
 
 ## 1. Which control answers it?
 
@@ -18,7 +18,11 @@ Take an incident from the news. Go through the controls and list the safeguards 
 
 Look at the squares of the safeguards you listed. If most of them are IG1, the organization did not need more tools, it needed the basics.
 
-## 4. Read the levels
+## 4. From one framework to another
+
+Choose one row of the comparison. Read the NIST CSF category and the ISO/IEC 27001 control in their own documents, then the safeguards of the CIS Control. Write one thing that each of the three says and the other two leave out.
+
+## 5. Read the levels
 
 Choose the level that is true of the place where you study or work in each of the three areas. Then write one action that would take each area to its next level, and who would have to do it.
 
