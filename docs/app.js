@@ -70,7 +70,7 @@ function downloadList(group) {
 }
 
 /* ---------- the five levels ---------- */
-const levels = [['أولي', 'Ad hoc'], ['قيد التطوير', 'Reactive'], ['محدد', 'Defined'], ['مدار', 'Managed'], ['محسن', 'Optimized']];
+const levels = [['أولي', 'Initial'], ['قيد التطوير', 'Developing'], ['محدد', 'Defined'], ['مدار', 'Managed'], ['محسن', 'Optimized']];
 
 function showLevel(scale) {
   const steps = all('label', scale);
@@ -82,7 +82,7 @@ function showLevel(scale) {
   const name = say(...levels[chosen]);
   const next = steps[chosen + 1]?.querySelector(`.${lang}`).textContent;
   verdict.textContent = next
-    ? say(`المستوى ${chosen + 1}، ${name}، والمستوى الذي بعده: ${next}`, `Level ${chosen + 1}, ${name}. The next level: ${next}`)
+    ? say(`المستوى ${chosen + 1}، ${name}، والمستوى الذي بعده: ${next}`, `Level ${chosen + 1}, ${name}. The next level: ${next[0].toLowerCase()}${next.slice(1)}`)
     : say(`المستوى ${chosen + 1}، ${name}، وبقي أن تحافظ عليه.`, `Level ${chosen + 1}, ${name}. What is left is to keep it there.`);
 }
 
