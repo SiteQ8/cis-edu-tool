@@ -6,17 +6,21 @@ const say = (ar, en) => (lang === 'ar' ? ar : en);
 /* ---------- the controls ---------- */
 const asks = all('.ask');
 
+// An Arabic word is found with or without its article, and however its hamza, its last ya or its ta marbuta is typed
+const plain = (text) => text.toLowerCase().replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+  .replace(/(^|[^\u0621-\u064a])[وفبك]?ال(?=[\u0621-\u064a]{3})/g, '$1').replace(/(^|[^\u0621-\u064a])[وف]?لل(?=[\u0621-\u064a]{3})/g, '$1');
+
 function filterControls() {
   const group = Number($('igFilter').value);
-  const words = $('searchControl').value.trim().toLowerCase();
+  const words = plain($('searchControl').value.trim());
   const number = /^\d+(\.\d+)?$/.test(words); // 8 is a control and 8.2 a safeguard, so 18.2 does not answer to 8.2
   let controls = 0;
   let safeguards = 0;
   asks.forEach((ask) => {
     let hits = 0;
-    const inTitle = !words || (number ? ask.id === `c${words}` : `${ask.querySelector('summary').textContent} ${ask.querySelector('.inside > p').textContent}`.toLowerCase().includes(words));
+    const inTitle = !words || (number ? ask.id === `c${words}` : plain(`${ask.querySelector('summary').textContent} ${ask.querySelector('.inside > p').textContent}`).includes(words));
     all('.guards li', ask).forEach((li) => {
-      const inLine = number ? li.querySelector('.code').textContent === words : li.textContent.toLowerCase().includes(words);
+      const inLine = number ? li.querySelector('.code').textContent === words : plain(li.textContent).includes(words);
       const show = Number(li.dataset.g) <= group && (inTitle || inLine);
       li.hidden = !show;
       if (show) hits += 1;
@@ -110,4 +114,4 @@ document.addEventListener('click', (e) => {
   const list = e.target.closest('[data-list]');
   if (list) downloadList(Number(list.dataset.list));
 });
-setLanguage('en');
+setLanguage(new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'en');

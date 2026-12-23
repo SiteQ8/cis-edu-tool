@@ -16,7 +16,7 @@ Download the list of the group and mark five safeguards that you expect to be mi
 
 Take an incident from the news. Go through the controls and list the safeguards that would have stopped it and the ones that would have revealed it. Searching for a word such as MFA, backup or logs helps to start.
 
-Look at the squares of the safeguards you listed. If most of them are IG1, the organization needed the basics before it needed more tools.
+Look at the group of each safeguard you listed. If most of them are IG1, the organization needed the basics before it needed more tools.
 
 ## 4. From one framework to another
 
